@@ -1,0 +1,18 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+bin/
+
+# Go
+gateway-go/vendor/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+brain-python/venv/
+.env
+*.proto
